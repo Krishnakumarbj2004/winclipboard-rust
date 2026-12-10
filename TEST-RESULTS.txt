@@ -1,0 +1,21 @@
+WinClip Rust edition v1.3.0 / extension version 4
+Validation report
+
+EXECUTED
+- Node.js simulated GNOME paste tests: 8/8 PASS (same tests as v3).
+- Node.js mock subprocess bridge tests: 5/5 PASS (IPC framing, partial writes,
+  request ordering, Unicode, delta projection, failure handling, shutdown).
+- JavaScript syntax: PASS (extension.js and bridge.js).
+- Bash syntax: PASS (install.sh, uninstall.sh, launch.sh).
+- Python integration test syntax: PASS.
+- Original stylesheet and clipboard SVG byte comparison: PASS.
+
+NOT EXECUTED
+- Rust unit tests (20 included): Rust/Cargo unavailable; no registry access.
+- Rust release compilation: same blocker. No precompiled binary or Cargo.lock.
+- Rust IPC end-to-end test: requires built binary.
+- GNOME 51 live integration and actual paste: GNOME/GJS unavailable.
+- GSettings schema compilation: glib-compile-schemas unavailable.
+
+GitHub Actions workflow and manual Fedora test instructions are included.
+This is a source release candidate, not a certified or fully tested application.

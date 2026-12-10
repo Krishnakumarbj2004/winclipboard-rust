@@ -1,0 +1,21 @@
+.wc-panel { background-color: #f3f3f3; color: #1b1b1b; border: 1px solid #d0d0d0; border-radius: 9px; padding: 12px; spacing: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.22); }
+.wc-panel.wc-dark { background-color: #292929; color: #f5f5f5; border-color: #4a4a4a; }
+.wc-header { spacing: 9px; padding: 5px 3px 9px; }
+.wc-title { font-size: 17px; font-weight: 600; }
+.wc-sub { font-size: 11px; color: #737373; padding: 3px; }
+.wc-dark .wc-sub { color: #bdbdbd; }
+.wc-btn { padding: 7px 9px; border-radius: 5px; color: inherit; }
+.wc-btn:hover, .wc-btn:focus { background-color: rgba(120,120,120,.18); }
+.wc-clear { border: 1px solid #c5c5c5; background-color: #fafafa; }
+.wc-dark .wc-clear { background-color: #353535; border-color: #505050; }
+.wc-list { spacing: 8px; padding: 1px 4px 4px 1px; }
+.wc-card { border-radius: 6px; border: 1px solid #dddddd; background-color: #ffffff; padding: 8px; spacing: 4px; }
+.wc-dark .wc-card { background-color: #353535; border-color: #454545; }
+.wc-card:hover { border-color: #8b8b8b; }
+.wc-selected { border-color: #0067c0; box-shadow: inset 3px 0 #0067c0; }
+.wc-dark .wc-selected { border-color: #60cdff; box-shadow: inset 3px 0 #60cdff; }
+.wc-preview { font-size: 13px; padding: 5px; color: inherit; }
+.wc-actions { spacing: 1px; }
+.wc-pin { color: #0067c0; }
+.wc-dark .wc-pin { color: #60cdff; }
+.wc-empty { padding: 34px 10px; text-align: center; font-size: 13px; }

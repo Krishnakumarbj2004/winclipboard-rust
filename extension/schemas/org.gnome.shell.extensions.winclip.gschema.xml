@@ -1,0 +1,4 @@
+<schemalist><schema id="org.gnome.shell.extensions.winclip" path="/org/gnome/shell/extensions/winclip/">
+<key name="winclip-open-history" type="as"><default>['&lt;Super&gt;v']</default></key>
+<key name="auto-paste" type="b"><default>true</default></key>
+</schema></schemalist>

@@ -1,0 +1,14 @@
+{
+  "uuid": "winclip@local.desktop",
+  "name": "WinClip \u2014 Clipboard history",
+  "description": "Rust-powered Windows-inspired local clipboard history for GNOME. Captures clipboard text, HTML and supported images; no network or telemetry. Retains pinned items locally. Unlock-dialog mode preserves history during screen lock, without capture or UI while locked.",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.winclip",
+  "session-modes": [
+    "user",
+    "unlock-dialog"
+  ],
+  "version": 4
+}
